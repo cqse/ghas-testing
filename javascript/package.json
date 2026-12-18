@@ -1,0 +1,8 @@
+{
+  "name": "ghas-testing-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Intentionally vulnerable test data for GitHub Advanced Security.",
+  "main": "src/server.js",
+  "license": "UNLICENSED"
+}
